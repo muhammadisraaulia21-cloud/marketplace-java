@@ -1,0 +1,5 @@
+admin,A1,admin,admin123
+customer,C1,customer,customer123
+customer,C2,irfan,irfan
+customer,C3,dom,123
+customer,C4,hani,123
